@@ -86,7 +86,7 @@ export default function Hero() {
           <div className="absolute -left-8 -top-8 h-20 w-20 rounded-full bg-white/10 blur-2xl" aria-hidden />
           <div className="absolute -right-10 bottom-10 h-28 w-28 rounded-full bg-primary/15 blur-2xl" aria-hidden />
 
-          <div className="glass-panel relative overflow-hidden rounded-3xl p-6">
+          <div className="relative overflow-hidden rounded-3xl border border-white/15 bg-gradient-to-br from-[#0c1426]/90 via-[#0d1b32]/90 to-[#0a1122]/90 backdrop-blur-xl p-6 shadow-2xl">
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm uppercase tracking-[0.2em] text-slate-300">Signature Suite</p>
