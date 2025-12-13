@@ -9,7 +9,7 @@ const navigation = [
 
 export default function Header() {
   return (
-    <header className="glass-panel sticky top-0 z-20 mb-6 flex items-center justify-between rounded-2xl px-6 py-4 backdrop-saturate-150">
+    <header className="sticky top-0 z-20 mb-6 flex items-center justify-between rounded-2xl border border-white/15 bg-gradient-to-br from-[#0c1426]/95 via-[#0d1b32]/95 to-[#0a1122]/95 backdrop-blur-xl px-6 py-4 shadow-2xl">
       <div className="flex items-center gap-4">
         <img src="/logo.svg" alt="Wedding Co. logo" className="h-12 w-12 drop-shadow-lg" />
         <div>
@@ -20,7 +20,7 @@ export default function Header() {
       </div>
 
       <nav aria-label="Primary">
-        <ul className="flex items-center gap-8 text-sm font-medium text-slate-50">
+        <ul className="flex items-center gap-8 text-sm font-medium text-white">
           {navigation.map((item) => (
             <li key={item.label}>
               <a
@@ -48,3 +48,4 @@ export default function Header() {
     </header>
   )
 }
+
