@@ -89,10 +89,10 @@ export default function Hero() {
           <div className="relative overflow-hidden rounded-3xl border border-white/15 bg-gradient-to-br from-[#0c1426]/90 via-[#0d1b32]/90 to-[#0a1122]/90 backdrop-blur-xl p-6 shadow-2xl">
             <div className="flex items-center justify-between">
               <div>
-                <p className="text-sm uppercase tracking-[0.2em] text-slate-300">Signature Suite</p>
+                <p className="text-sm uppercase tracking-[0.2em] text-slate-200">Signature Suite</p>
                 <p className="text-2xl font-semibold text-white">Amelia & Rowan</p>
               </div>
-              <span className="rounded-full bg-white/10 px-3 py-1 text-xs text-slate-100">Lisbon</span>
+              <span className="rounded-full border border-white/20 bg-white/15 px-3 py-1 text-xs font-semibold text-white">Lisbon</span>
             </div>
 
             <div className="mt-4 grid grid-cols-2 gap-3">
@@ -100,37 +100,37 @@ export default function Hero() {
                 <p className="text-sm text-slate-200">Lookbook preview</p>
                 <div className="mt-3 h-28 rounded-xl bg-[radial-gradient(circle_at_30%_30%,rgba(244,114,182,0.35),transparent_55%),radial-gradient(circle_at_70%_50%,rgba(124,58,237,0.35),transparent_40%),linear-gradient(135deg,rgba(255,255,255,0.08),rgba(255,255,255,0.02))]" />
               </div>
-              <div className="flex flex-col justify-between rounded-2xl bg-white/10 p-4 shadow-lg backdrop-blur">
+              <div className="flex flex-col justify-between rounded-2xl border border-white/15 bg-white/12 p-4 shadow-lg backdrop-blur">
                 <div>
-                  <p className="text-xs uppercase tracking-wide text-slate-200">Mood board</p>
+                  <p className="text-xs uppercase tracking-wide text-slate-100 font-semibold">Mood board</p>
                   <p className="mt-1 text-sm text-white">Modern romantic • Sea cliffs • Soft lilac</p>
                 </div>
                 <div className="mt-4 flex items-center justify-between">
                   <p className="text-3xl font-bold text-white">+22</p>
-                  <span className="text-xs text-slate-200">curated scenes</span>
+                  <span className="text-xs text-slate-100 font-medium">curated scenes</span>
                 </div>
               </div>
             </div>
 
-            <div className="mt-5 rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-slate-100">
+            <div className="mt-5 rounded-2xl border border-white/15 bg-white/8 p-4 text-sm">
               <div className="flex items-center justify-between">
                 <p className="font-semibold text-white">Coordination timeline</p>
-                <span className="rounded-full bg-emerald-400/20 px-3 py-1 text-xs text-emerald-200">
+                <span className="rounded-full border border-emerald-400/30 bg-emerald-400/25 px-3 py-1 text-xs font-semibold text-emerald-100">
                   On track
                 </span>
               </div>
-              <div className="mt-3 grid grid-cols-3 gap-3 text-xs text-slate-200">
-                <div className="rounded-lg bg-white/5 p-3">
+              <div className="mt-3 grid grid-cols-3 gap-3 text-xs">
+                <div className="rounded-lg border border-white/10 bg-white/8 p-3">
                   <p className="font-semibold text-white">Design lock</p>
-                  <p>Week 3</p>
+                  <p className="text-slate-200">Week 3</p>
                 </div>
-                <div className="rounded-lg bg-white/5 p-3">
+                <div className="rounded-lg border border-white/10 bg-white/8 p-3">
                   <p className="font-semibold text-white">Vendors</p>
-                  <p>Curated & booked</p>
+                  <p className="text-slate-200">Curated & booked</p>
                 </div>
-                <div className="rounded-lg bg-white/5 p-3">
+                <div className="rounded-lg border border-white/10 bg-white/8 p-3">
                   <p className="font-semibold text-white">Run of show</p>
-                  <p>Draft v2</p>
+                  <p className="text-slate-200">Draft v2</p>
                 </div>
               </div>
             </div>
